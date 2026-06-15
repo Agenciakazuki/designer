@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__visualize__read_me",
+      "mcp__visualize__show_widget",
+      "Skill(run)",
+      "Skill(run:*)",
+      "Bash(bun run *)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(where bun *)",
+      "Bash(where npm *)",
+      "Bash(where node *)",
+      "PowerShell(Get-Command bun, npm, node -ErrorAction SilentlyContinue)",
+      "PowerShell($env:PATH -split ';' | Where-Object { $_ -ne '' })",
+      "Bash(git --version)",
+      "Bash(gh --version)",
+      "Bash(git init *)",
+      "Bash(git remote *)",
+      "Bash(git add *)"
+    ]
+  }
+}
