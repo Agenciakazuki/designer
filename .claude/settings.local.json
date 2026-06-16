@@ -16,7 +16,28 @@
       "Bash(gh --version)",
       "Bash(git init *)",
       "Bash(git remote *)",
-      "Bash(git add *)"
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)",
+      "Bash(git push *)",
+      "Skill(update-config)",
+      "Skill(update-config:*)",
+      "Bash(git commit *)"
+    ]
+  },
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cd \"H:\\Meu Drive\\Agencia Kazuki\\Clientes\\Kazuki\\SITE\\alexandre-santos-sites-main\" && git add -A && git commit -m \"auto: save changes\" && git push origin master",
+            "shell": "powershell",
+            "statusMessage": "Enviando para o GitHub...",
+            "async": true
+          }
+        ]
+      }
     ]
   }
 }
